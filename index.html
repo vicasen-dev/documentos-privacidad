@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mis Documentos · Política de privacidad</title>
-<style>body{font:18px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;background:#101418;color:#eef2f6}h1{font-size:28px;line-height:1.25}h2{font-size:21px;margin-top:30px}</style>
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;background:#101418;color:#eef2f6}a{color:#6db3f2}h1{font-size:28px;line-height:1.25}h2{font-size:21px;margin-top:30px}</style>
 </head>
 <body>
 <h1>Mis Documentos · Política de privacidad</h1>
@@ -12,16 +12,23 @@
 <p>Esta política se aplica a la app para Android «Mis Documentos» (com.vicenteasan.documentos).</p>
 
 <h2>Resumen</h2>
-<p>Mis Documentos no recoge, no envía y no comparte ningún dato. Todo se queda en tu móvil.</p>
+<p>Mis Documentos no recoge, no envía y no comparte ningún dato. Tus documentos se guardan cifrados y se quedan en tu móvil.</p>
 
 <h2>Qué guarda la app y dónde</h2>
 <p>La app guarda lo siguiente en su almacenamiento privado, dentro del móvil:</p>
 <ul>
+  <li>Los documentos que añades (imágenes, PDF y sus miniaturas) y sus datos: nombre, categoría, número, fechas y notas. Todo cifrado con AES-256.</li>
   <li>Una clave aleatoria de cifrado, protegida con tu PIN y con el almacén seguro de Android (Keystore). El PIN no se guarda.</li>
   <li>Si activas la huella, otra copia protegida de esa clave, que solo se puede usar tras confirmar tu huella. La huella la comprueba Android: la app nunca tiene acceso a ella.</li>
   <li>El tiempo de bloqueo que elijas y el número de intentos fallidos de PIN, con el momento del último.</li>
 </ul>
-<p>La versión de prueba actual todavía no permite guardar documentos. Esta política se actualizará cuando se añada esa función.</p>
+
+<h2>Escanear e importar</h2>
+<p>Para escanear, la app abre el escáner de documentos de Google (ML Kit), que forma parte de los Servicios de Google Play del móvil. La app recibe las páginas, las guarda cifradas y borra las copias temporales. No las añade a la galería. El funcionamiento de los Servicios de Google Play, incluidos los datos técnicos o de uso que puedan recoger, se rige por la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</p>
+<p>Al importar, la app solo lee el archivo que eliges. El original sigue en su sitio.</p>
+
+<h2>Portapapeles</h2>
+<p>Si copias el número de un documento, la app lo marca como contenido sensible e intenta borrarlo del portapapeles a los 60 segundos.</p>
 
 <h2>Conexión a Internet</h2>
 <p>La app no tiene permiso de Internet. No hay analíticas, publicidad, cuentas ni nube.</p>
@@ -30,7 +37,7 @@
 <p>La app tiene desactivadas la copia de seguridad automática de Android y la transferencia de sus datos a otro móvil.</p>
 
 <h2>Conservación y borrado de los datos</h2>
-<p>Los datos se conservan en el móvil mientras la app esté instalada. Para borrarlos, desinstala la app o borra sus datos en los ajustes de Android.</p>
+<p>Los datos se conservan en el móvil mientras la app esté instalada. Puedes eliminar cada documento desde la app. Para borrarlo todo, desinstala la app o borra sus datos en los ajustes de Android.</p>
 
 <h2>Contacto</h2>
 <p>Para cualquier duda, escribe a la dirección de contacto que aparece en la ficha de la app en Google Play.</p>
